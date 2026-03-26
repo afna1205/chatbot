@@ -1,0 +1,55 @@
+{
+    "user_perspective": {
+        "who_they_are": "A child aged 5-10 who gets overwhelmed by problems but learns better through watching characters overcome chaos with energy and action.",
+        "daily_pain": "Facing everyday challenges or uncertainties that feel big and confusing, needing to see someone (or something) handle it with confidence and movement.",
+        "what_they_want": "To watch creatures solve real problems in their world while feeling entertained and energized, not lectured.",
+        "emotional_trigger": "Seeing chaos resolved through action and visual comedy \u2014 the underdog winning through persistence and absurdity."
+    },
+    "target_audience": {
+        "age_range": "5-10 years old",
+        "location": "Global (animation transcends language)",
+        "background": "Children who watch Cartoon Network and similar platforms, drawn to physical comedy and character-driven stories.",
+        "awareness_level": "problem-aware"
+    },
+    "video_type": "story",
+    "content_goals": {
+        "primary_goal": "Create animated shorts where helpful creatures solve real kid problems through chaotic, energetic physical comedy that teaches without preaching.",
+        "call_to_action": "Watch the next episode to see what problem the creature solves next."
+    },
+    "tone_of_voice": {
+        "style": "Energetic and playful, absurd and visual, action-driven without being preachy or calm",
+        "words_to_use": [
+            "chaos",
+            "creature",
+            "underdog",
+            "physical comedy",
+            "helpful"
+        ],
+        "words_to_avoid": [
+            "calm",
+            "lesson",
+            "moral",
+            "teaching moment",
+            "educational"
+        ]
+    },
+    "research_directives": {
+        "search_queries": [
+            "why kids love Oggy and the Cockroaches physical comedy",
+            "animated series that teach kids through character not instruction",
+            "best creature-based cartoons for 5-10 year olds",
+            "how slapstick humor engages children's problem-solving",
+            "animated shows blending entertainment with helpful behavior modeling"
+        ],
+        "communities_to_study": [
+            "r/cartoons",
+            "r/AnimationStudios",
+            "YouTube comment sections on Oggy clips and similar shows",
+            "Animation subreddits focused on kids' content"
+        ],
+        "knowledge_gaps": [
+            "What specific real-world problems do 5-10 year olds actually want to see creatures solve?",
+            "How do successful kid animators balance chaos energy with teachable moments without being preachy?"
+        ]
+    }
+}
